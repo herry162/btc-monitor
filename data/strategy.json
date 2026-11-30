@@ -7584,6 +7584,75 @@
       "usd_cash": 1090000000.0,
       "is_update": true,
       "looks_like_update": true
+    },
+    "0001193125-26-480940": {
+      "filed": "2026-11-30",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
+      "acceptance": "2026-11-30T13:00:14.000Z",
+      "v": 4,
+      "atm": {
+        "STRF": {
+          "shares": 0.0,
+          "notional_m": 0.0,
+          "proceeds_m": 0.0
+        },
+        "STRC": {
+          "shares": 0.0,
+          "notional_m": 0.0,
+          "proceeds_m": 0.0
+        },
+        "STRK": {
+          "shares": 0.0,
+          "notional_m": 0.0,
+          "proceeds_m": 0.0
+        },
+        "STRD": {
+          "shares": 0.0,
+          "notional_m": 0.0,
+          "proceeds_m": 0.0
+        },
+        "MSTR": {
+          "shares": 254144.0,
+          "notional_m": 0.0,
+          "proceeds_m": 22.8
+        }
+      },
+      "repurchase": {
+        "STRF": {
+          "shares": 0.0,
+          "price_m": 0.0
+        },
+        "STRC": {
+          "shares": 2316243.0,
+          "price_m": 227.1
+        },
+        "STRK": {
+          "shares": 0.0,
+          "price_m": 0.0
+        },
+        "STRD": {
+          "shares": 0.0,
+          "price_m": 0.0
+        },
+        "MSTR": {
+          "shares": 0.0,
+          "price_m": 0.0
+        }
+      },
+      "btc": {
+        "holdings": 852500.0,
+        "purchased": 1195.0,
+        "sold": 0.0
+      },
+      "converts": [],
+      "warnings": [],
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "usd_reserve": 3710000000.0,
+      "usd_cash": 810600000.0,
+      "is_update": true,
+      "looks_like_update": true
     }
   },
   "reports": {
@@ -7733,7 +7802,7 @@
       }
     }
   },
-  "checked_at": 1796043675,
+  "checked_at": 1796044531,
   "backlog_8k": 0,
   "reparse_left": 0
 }
