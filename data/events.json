@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796648445,
-  "count": 308,
+  "generated_at": 1796648489,
+  "count": 312,
   "events": [
     {
       "accession": "0001193125-20-313349",
@@ -8317,7 +8317,114 @@
       "coupon_rate": null,
       "conversion_price": null,
       "notes": null
+    },
+    {
+      "accession": "0001193125-26-488929",
+      "filed_at": "2026-12-07T08:00:16-05:00",
+      "filed_date": "2026-12-07",
+      "form": "8-K",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "type": "btc_buy",
+      "security": null,
+      "shares": null,
+      "net_proceeds_usd": null,
+      "notional_usd": null,
+      "btc": 500.0,
+      "avg_price_usd": null,
+      "use_of_proceeds": {
+        "btc_buy_usd": null,
+        "usd_reserve_usd": null,
+        "repurchase_usd": null,
+        "dividend_usd": null
+      },
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+      "parse_confidence": "high",
+      "stage": null,
+      "coupon_rate": null,
+      "conversion_price": null,
+      "notes": null
+    },
+    {
+      "accession": "0001193125-26-488929",
+      "filed_at": "2026-12-07T08:00:16-05:00",
+      "filed_date": "2026-12-07",
+      "form": "8-K",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "type": "mstr_atm",
+      "security": "MSTR",
+      "shares": 4371371.0,
+      "net_proceeds_usd": 319700000.0,
+      "notional_usd": null,
+      "btc": null,
+      "avg_price_usd": null,
+      "use_of_proceeds": {
+        "btc_buy_usd": null,
+        "usd_reserve_usd": null,
+        "repurchase_usd": null,
+        "dividend_usd": null
+      },
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+      "parse_confidence": "high",
+      "stage": null,
+      "coupon_rate": null,
+      "conversion_price": null,
+      "notes": null
+    },
+    {
+      "accession": "0001193125-26-488929",
+      "filed_at": "2026-12-07T08:00:16-05:00",
+      "filed_date": "2026-12-07",
+      "form": "8-K",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "type": "pref_repurchase",
+      "security": "STRC",
+      "shares": 3033157.0,
+      "net_proceeds_usd": 292700000.0,
+      "notional_usd": null,
+      "btc": null,
+      "avg_price_usd": null,
+      "use_of_proceeds": {
+        "btc_buy_usd": null,
+        "usd_reserve_usd": null,
+        "repurchase_usd": null,
+        "dividend_usd": null
+      },
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+      "parse_confidence": "high",
+      "stage": null,
+      "coupon_rate": null,
+      "conversion_price": null,
+      "notes": null
+    },
+    {
+      "accession": "0001193125-26-488929",
+      "filed_at": "2026-12-07T08:00:16-05:00",
+      "filed_date": "2026-12-07",
+      "form": "8-K",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "type": "usd_reserve",
+      "security": null,
+      "shares": null,
+      "net_proceeds_usd": 4513500000.0,
+      "notional_usd": null,
+      "btc": null,
+      "avg_price_usd": null,
+      "use_of_proceeds": {
+        "btc_buy_usd": null,
+        "usd_reserve_usd": 3700000000.0,
+        "repurchase_usd": null,
+        "dividend_usd": null
+      },
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+      "parse_confidence": "high",
+      "stage": null,
+      "coupon_rate": null,
+      "conversion_price": null,
+      "notes": null
     }
-  ],
-  "worker_url": "https://btc-monitor-sec.herry162.workers.dev"
+  ]
 }
