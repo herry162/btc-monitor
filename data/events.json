@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797253243,
+  "generated_at": 1797253276,
   "count": 312,
   "events": [
     {
@@ -8426,6 +8426,5 @@
       "conversion_price": null,
       "notes": null
     }
-  ],
-  "worker_url": "https://btc-monitor-sec.herry162.workers.dev"
+  ]
 }
