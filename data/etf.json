@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "fetched_at": 1797337831,
+  "fetched_at": 1797349518,
   "source": "SoSoValue",
   "backfill": {
     "param": null,
@@ -318,6 +318,11 @@
       "date": "2026-12-11",
       "total": -197.2,
       "aum_b": 54.51
+    },
+    {
+      "date": "2026-12-14",
+      "total": -293.1,
+      "aum_b": 54.26
     }
   ]
 }
