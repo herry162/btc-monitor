@@ -7791,6 +7791,20 @@
       "usd_cash": 847400000.0,
       "is_update": true,
       "looks_like_update": true
+    },
+    "0001193125-26-498519": {
+      "filed": "2026-12-16",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/mstr-20261215.htm",
+      "acceptance": "2026-12-16T13:00:15.000Z",
+      "v": 4,
+      "atm": {},
+      "repurchase": {},
+      "btc": {},
+      "converts": [],
+      "warnings": [],
+      "is_update": false,
+      "looks_like_update": false
     }
   },
   "reports": {
@@ -7940,7 +7954,7 @@
       }
     }
   },
-  "checked_at": 1797426036,
+  "checked_at": 1797426095,
   "backlog_8k": 0,
   "reparse_left": 0
 }
